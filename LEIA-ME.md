@@ -75,3 +75,7 @@ Com um domínio como `amigopet.com.br`, o link fica mais profissional e confiáv
 - **Promessas:** não prometa nos anúncios resultados de saúde ou de comportamento do animal. O app organiza e não substitui o veterinário.
 - **Revisão jurídica:** peça a um advogado, de preferência com experiência em LGPD, que revise os Termos e a Política antes de vender.
 - **Telas da página:** são ilustrativas (usam o Thor como exemplo).
+
+## Microsoft Clarity
+
+O código do Clarity (ID `zl9d3t8etw`) está instalado no `<head>` do `index.html`. Ele só funciona na página hospedada (não na prévia do Claude). No painel do Clarity, use **Setup > Verify installation** para conferir: os primeiros dados podem levar algumas horas. A Política de Privacidade desta pasta (`privacidade.html`) já tem a seção 14 explicando o uso. Se mudar ou remover o Clarity, atualize essa seção.
